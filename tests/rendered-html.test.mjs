@@ -149,10 +149,10 @@ test("keeps owner-editable content files in place", async () => {
   assert.equal(researchItems[3].sortDate, "2025-05-01");
   assert.equal(researchItems[4].sortDate, "2025-01-01");
   const generatedWritings = JSON.parse(writings);
-  assert.equal(generatedWritings.length, 3);
+  assert.equal(generatedWritings.length, 4);
   assert.equal(
     generatedWritings.filter((item) => item.published).length,
-    2,
+    3,
   );
   assert.match(template, /published: false/);
   assert.match(guide, /public\/files/);
