@@ -9,54 +9,80 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Symbol >>
 endobj
 6 0 obj
-<< /Length 2970 >>
+<< /Length 3982 >>
 stream
-BT /F2 25 Tf 1 0 0 1 54 738 Tm (Number Theory) Tj ET
-BT /F1 12 Tf 1 0 0 1 54 716 Tm (NCSSM | Spring 2025 | Syllabus) Tj ET
-BT /F1 10 Tf 1 0 0 1 54 695 Tm (Faculty sponsor: Dr. Avineri) Tj ET
-BT /F1 10 Tf 1 0 0 1 54 676 Tm (Course organizers: Matias Relyea, Peyton Jackson, Tatiana Medved, Cathy Deng, Grace Luo) Tj ET
-0.65 G 54 660 m 558 660 l S 0 G
-BT /F2 12 Tf 1 0 0 1 54 640 Tm (Course description) Tj ET
-BT /F1 11 Tf 1 0 0 1 54 620 Tm (An introduction to elementary and more advanced number theory, emphasizing mathematical) Tj ET
-BT /F1 11 Tf 1 0 0 1 54 605 Tm (exploration, proof and problem-solving. Students are encouraged to seek out or develop proofs.) Tj ET
-BT /F1 11 Tf 1 0 0 1 54 590 Tm (The course culminates in a presentation on a topic of each student's choice.) Tj ET
-BT /F2 12 Tf 1 0 0 1 54 558 Tm (Proposed weekly schedule) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 535 Tm (Week 1) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 535 Tm (Introduction to elementary number theory and course overview) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 507 Tm (Week 2) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 507 Tm (Divisibility rules; modular arithmetic and its properties) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 479 Tm (Week 3) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 479 Tm (Linear congruences; Chicken McNugget theorem; Bezout's lemma) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 451 Tm (Week 4) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 451 Tm (GCD and LCM; Euclidean and extended Euclidean algorithms) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 423 Tm (Week 5) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 423 Tm (Chinese remainder theorem; systems of congruences and applications) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 395 Tm (Week 6) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 395 Tm (Multiplicative functions; divisor and sum-of-divisors functions; perfect numbers) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 367 Tm (Week 7) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 367 Tm (Fermat's little theorem, Wilson's theorem, and Euler's theorem) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 339 Tm (Week 8) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 339 Tm (Primitive roots and order) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 311 Tm (Week 9) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 311 Tm (Further topics in order; problem-solving) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 283 Tm (Week 10) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 283 Tm (Quadratic congruences and quadratic reciprocity) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 255 Tm (Week 11) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 255 Tm (Applications of elementary number theory, e.g., cryptography) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 227 Tm (Week 12) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 227 Tm (Miscellaneous topics, e.g., algebraic number theory) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 199 Tm (Week 13) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 199 Tm (Miscellaneous topics, e.g., Stern-Brocot tree, continued fractions, Pell's equations) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 171 Tm (Week 14) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 171 Tm (Miscellaneous topics, e.g., elliptic curves) Tj ET
-BT /F2 10 Tf 1 0 0 1 54 143 Tm (Week 15) Tj ET
-BT /F1 10 Tf 1 0 0 1 112 143 Tm (Final presentations) Tj ET
+0.5 w
+BT /F1 11 Tf 1 0 0 1 72 720 Tm (This forum is an introduction to elementary number theory and more advanced topics in) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 706 Tm (number theory. This forum is an excellent complement for students taking Topics in) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 692 Tm (Theoretical Mathematics \(MA4310\) as we will cover adjacent topics in more depth. We will) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 678 Tm (cover everything from divisibility rules to Euler\222s theorem to quadratic reciprocity. While) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 664 Tm (we encourage forum members to seek out proofs or prove results on their own, we will not) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 650 Tm (explicitly present rigorous proofs for everything. The forum will culminate in a final) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 636 Tm (presentation on a topic of the student\222s choice. \(Snacks provided by Cathy\)) Tj ET
+72 607 m 540 607 l S
+BT /F1 11 Tf 1 0 0 1 79 592 Tm (Week 1) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 592 Tm (What to expect from this forum and how we\222re running it!) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 578 Tm (What is number theory? Introduction to elementary number theory) Tj ET
+72 567 m 540 567 l S
+BT /F1 11 Tf 1 0 0 1 79 552 Tm (Week 2) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 552 Tm (Divisibility rules; Modular Arithmetic; Properties of modular) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 538 Tm (arithmetic \(multiplication, etc\)) Tj ET
+72 527 m 540 527 l S
+BT /F1 11 Tf 1 0 0 1 79 512 Tm (Week 3) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 512 Tm (Linear Congruences) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 498 Tm (Eg. Chicken McNugget theorem, Bezout\222s Lemma) Tj ET
+72 487 m 540 487 l S
+BT /F1 11 Tf 1 0 0 1 79 472 Tm (Week 4) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 472 Tm (Miscellaneous things) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 458 Tm (Eg. GCD and LCM, Euclidean Algorithm, Extended Euclidean) Tj ET
+72 447 m 540 447 l S
+BT /F1 11 Tf 1 0 0 1 79 432 Tm (Week 5) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 432 Tm (Chinese Remainder Theorem) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 418 Tm (System of linear congruences; Applications of Chinese Remainder Theorem) Tj ET
+72 407 m 540 407 l S
+BT /F1 11 Tf 1 0 0 1 79 392 Tm (Week 6) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 392 Tm (Multiplicative Functions and number-theoretic functions) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 378 Tm (Eg. Divisor function d\(n\), Sum of divisors ) Tj ET
+BT /F2 11 Tf 1 0 0 1 352.729 378 Tm (s) Tj ET
+BT /F1 11 Tf 1 0 0 1 359.36 378 Tm (\(n\), Perfect Numbers) Tj ET
+72 367 m 540 367 l S
+BT /F1 11 Tf 1 0 0 1 79 352 Tm (Week 7) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 352 Tm (Fermat\222s Little Theorem, Wilson\222s Theorem, Euler\222s theorem) Tj ET
+72 341 m 540 341 l S
+BT /F1 11 Tf 1 0 0 1 79 326 Tm (Week 8) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 326 Tm (Primitive Roots and order) Tj ET
+72 315 m 540 315 l S
+BT /F1 11 Tf 1 0 0 1 79 300 Tm (Week 9) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 300 Tm (More order, Problem-solving) Tj ET
+72 289 m 540 289 l S
+BT /F1 11 Tf 1 0 0 1 79 274 Tm (Week 10) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 274 Tm (Quadratic Congruences and Quadratic Reciprocity) Tj ET
+72 263 m 540 263 l S
+BT /F1 11 Tf 1 0 0 1 79 248 Tm (Week 11) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 248 Tm (Applications of elementary number theory; Eg. Cryptography) Tj ET
+72 237 m 540 237 l S
+BT /F1 11 Tf 1 0 0 1 79 222 Tm (Week 12) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 222 Tm (Miscellaneous Topics; E.g. Algebraic Number Theory topics) Tj ET
+72 211 m 540 211 l S
+BT /F1 11 Tf 1 0 0 1 79 196 Tm (Week 13) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 196 Tm (Miscellaneous Topics; E.g. Stern Brocot Tree, Continued Fractions,) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 182 Tm (Pell\222s Equations) Tj ET
+72 171 m 540 171 l S
+BT /F1 11 Tf 1 0 0 1 79 156 Tm (Week 14) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 156 Tm (Miscellaneous Topics; E.g. Elliptic Curves) Tj ET
+72 145 m 540 145 l S
+BT /F1 11 Tf 1 0 0 1 79 130 Tm (Week 15) Tj ET
+BT /F1 11 Tf 1 0 0 1 151 130 Tm (Final presentations) Tj ET
+72 119 m 540 119 l S
+72 607 m 72 119 l S
+144 607 m 144 119 l S
+540 607 m 540 119 l S
 endstream
 endobj
 xref
@@ -66,10 +92,10 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000251 00000 n 
-0000000321 00000 n 
-0000000396 00000 n 
+0000000348 00000 n 
+0000000415 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-3417
+4448
 %%EOF
