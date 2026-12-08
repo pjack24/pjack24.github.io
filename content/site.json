@@ -31,16 +31,16 @@
       ]
     },
     {
-      "title": "Explorations in Number Theory",
+      "title": "Number Theory",
       "affiliation": "NCSSM",
       "date": "Spring 2025",
       "summary": "Co-designed and taught an introductory course in elementary number theory.",
       "links": [
         {
           "label": "Syllabus",
-          "url": "",
-          "comingSoon": true,
-          "tooltip": "Coming soon"
+          "url": "/files/number-theory-syllabus.pdf",
+          "comingSoon": false,
+          "tooltip": ""
         }
       ]
     }
