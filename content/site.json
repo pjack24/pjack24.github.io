@@ -18,9 +18,9 @@
       "links": [
         {
           "label": "Syllabus",
-          "url": "",
-          "comingSoon": true,
-          "tooltip": "Coming soon"
+          "url": "/files/technical-ai-safety-fellowship-syllabus.pdf",
+          "comingSoon": false,
+          "tooltip": ""
         },
         {
           "label": "Final quiz",
