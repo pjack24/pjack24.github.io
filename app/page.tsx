@@ -104,15 +104,14 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <div className="section-heading-row testimonials-heading"><h2 id="testimonials-title">Student testimonials</h2></div>
-          <div className="testimonial-grid" aria-labelledby="testimonials-title">
+          <section className="testimonial-grid" aria-label="Student testimonials">
             {site.testimonials.length ? site.testimonials.map((testimonial) => (
               <figure className="testimonial-card" key={testimonial.quote}>
                 <blockquote>“{testimonial.quote}”</blockquote>
                 {testimonial.attribution && <figcaption>{testimonial.attribution}</figcaption>}
               </figure>
             )) : <div className="testimonial-card testimonial-pending">Coming soon.</div>}
-          </div>
+          </section>
         </section>
       )}
     </main>

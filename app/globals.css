@@ -1438,7 +1438,6 @@ p {
   line-height: 1.3;
 }
 .teaching-card p { margin: 0 0 1.15rem; color: var(--muted); }
-.testimonials-heading { margin-top: 2.5rem; }
 .testimonial-card blockquote { margin: 0; font-style: italic; }
 .testimonial-card figcaption { margin-top: 0.8rem; color: var(--quiet); font-size: 0.85rem; }
 .testimonial-pending { color: var(--quiet); font-size: 0.9rem; }
@@ -1448,21 +1447,21 @@ p {
 }
 
 /* Compact testimonials and current research. */
-.testimonials-heading {
-  margin-top: 1.8rem;
-  margin-bottom: 0.75rem;
-}
 .testimonial-grid {
+  margin-top: 1rem;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.65rem;
 }
 .testimonial-card {
+  display: flex;
+  flex-direction: column;
   padding: 0.85rem 1rem;
   font-size: 0.86rem;
   line-height: 1.55;
 }
 .testimonial-card figcaption {
-  margin-top: 0.6rem;
+  margin-top: auto;
+  padding-top: 0.6rem;
   font-size: 0.72rem;
 }
 .current-work {
