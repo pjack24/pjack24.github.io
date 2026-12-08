@@ -64,7 +64,7 @@ export default function Home() {
                   {paragraph}
                   {index === site.bio.length - 1 && site.email && (
                     <>
-                      {" "}
+                      <br />
                       <a className="bio-email" href={`mailto:${site.email}`}>
                         {site.email}
                       </a>

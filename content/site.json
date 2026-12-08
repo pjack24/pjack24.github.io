@@ -3,7 +3,7 @@
   "eyebrow": "",
   "headline": "Peyton Jackson",
   "bio": [
-    "Hi! I am a Columbia undergrad interested in using tools from mathematics and statistics to interpret complex machine learning models. I also care a lot about AI safety and biosecurity. You can find some of my work on these topics on my website, and occasionally a miscellaneous blog post or two. I also have the stereotypical math interests of violin and rock climbing."
+    "Hi! I am a Columbia undergrad interested in using tools from mathematics and statistics to understand complex machine learning models. I also care a lot about AI safety and biosecurity. You can find some of my work on these topics on my website, and occasionally a miscellaneous blog post or two. I also have the stereotypical math interests of violin and rock climbing."
   ],
   "photo": "/profile-cropped.png",
   "photoAlt": "Peyton Jackson sitting outdoors beside a river at sunset",
@@ -34,7 +34,7 @@
       "title": "Explorations in Number Theory",
       "affiliation": "NCSSM",
       "date": "Spring 2025",
-      "summary": "Co-designed and taught an introductory course in elementary number theory as part of NCSSM’s student-run course program.",
+      "summary": "Co-designed and taught an introductory course in elementary number theory.",
       "links": [
         {
           "label": "Syllabus",
@@ -45,5 +45,18 @@
       ]
     }
   ],
-  "testimonials": []
+  "testimonials": [
+    {
+      "quote": "Peyton was super knowledgeable and engaging. Even though I didn't have much prior background in ML or AI safety going into the fellowship, I found his explanations to be very clear and I gained a deeper perspective and interest for AI safety as a whole.",
+      "attribution": "Technical AI Safety Fellowship participant"
+    },
+    {
+      "quote": "Peyton is a great conversation facilitator and makes difficult concepts understandable if you ask him questions.",
+      "attribution": "Technical AI Safety Fellowship participant"
+    },
+    {
+      "quote": "Super approachable and very eager/passionate about his topic.",
+      "attribution": "Technical AI Safety Fellowship participant"
+    }
+  ]
 }

@@ -40,9 +40,9 @@
     "links": [
       {
         "label": "Paper",
-        "url": "",
-        "comingSoon": true,
-        "tooltip": "Coming soon"
+        "url": "https://openreview.net/pdf?id=H6XBc2G01s",
+        "comingSoon": false,
+        "tooltip": ""
       },
       {
         "label": "Poster",
@@ -59,7 +59,7 @@
     "title": "CRIS Lab Research",
     "date": "Fall 2026 – present",
     "sortDate": "2026-09-01",
-    "affiliation": "Columbia University",
+    "affiliation": "CRIS Lab",
     "kind": "Project",
     "summary": "Investigating the theory of deep learning with mathematics and statistics.",
     "pdf": "",
@@ -81,7 +81,7 @@
     "title": "Probabilistic Modeling of Transformer Circuits",
     "date": "Fall 2026",
     "sortDate": "2026-09-01",
-    "affiliation": "Columbia University · Probabilistic Models & Machine Learning",
+    "affiliation": "STCS6701",
     "kind": "Project",
     "summary": "Understanding transformer circuits through probabilistic modeling.",
     "pdf": "",
