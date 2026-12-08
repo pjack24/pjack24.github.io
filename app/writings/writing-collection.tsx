@@ -14,7 +14,7 @@ type Filter = "all" | WritingType;
 const filters: { value: Filter; label: string }[] = [
   { value: "all", label: "All" },
   { value: "blog-post", label: "Long" },
-  { value: "short-fiction", label: "Short fiction" },
+  { value: "short-fiction", label: "Fiction" },
   { value: "quick-take", label: "Short" },
 ];
 

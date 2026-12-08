@@ -214,7 +214,7 @@ export const writings: WritingItem[] = (
 
 export const writingTypeLabels: Record<WritingType, string> = {
   "blog-post": "Long",
-  "short-fiction": "Short fiction",
+  "short-fiction": "Fiction",
   "quick-take": "Short",
 };
 
