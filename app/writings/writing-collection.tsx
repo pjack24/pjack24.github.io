@@ -13,9 +13,9 @@ type Filter = "all" | WritingType;
 
 const filters: { value: Filter; label: string }[] = [
   { value: "all", label: "All" },
-  { value: "blog-post", label: "Blog posts" },
+  { value: "blog-post", label: "Long" },
   { value: "short-fiction", label: "Short fiction" },
-  { value: "quick-take", label: "Quick takes" },
+  { value: "quick-take", label: "Short" },
 ];
 
 function formatDate(value: string) {

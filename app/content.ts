@@ -213,9 +213,9 @@ export const writings: WritingItem[] = (
   .sort((a, b) => b.date.localeCompare(a.date));
 
 export const writingTypeLabels: Record<WritingType, string> = {
-  "blog-post": "Blog post",
+  "blog-post": "Long",
   "short-fiction": "Short fiction",
-  "quick-take": "Quick take",
+  "quick-take": "Short",
 };
 
 export function withBasePath(path: string) {

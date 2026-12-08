@@ -5,7 +5,7 @@ import { WritingCollection } from "./writing-collection";
 
 export const metadata: Metadata = {
   title: "Writings",
-  description: "Blog posts, short fiction, and quick takes.",
+  description: "Long-form writing, short fiction, and short-form writing.",
 };
 
 export default function WritingsPage() {
