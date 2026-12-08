@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { site, withBasePath } from "./content";
+import { ResourceLinks } from "./components/ResourceLinks";
 
 export const metadata: Metadata = {
   title: "Home",
@@ -87,6 +88,30 @@ export default function Home() {
         </div>
         <Portrait />
       </section>
+      {site.teaching.length > 0 && (
+        <section className="teaching-section" aria-labelledby="teaching-title">
+          <div className="section-heading-row"><h2 id="teaching-title">Teaching</h2></div>
+          <div className="teaching-grid">
+            {site.teaching.map((course) => (
+              <article className="teaching-card" key={course.title}>
+                <div className="item-meta"><span>{course.date}</span><span className="item-affiliation">{course.affiliation}</span></div>
+                <h3>{course.title}</h3>
+                <p>{course.summary}</p>
+                <div className="item-links"><ResourceLinks links={course.links} /></div>
+              </article>
+            ))}
+          </div>
+          <div className="section-heading-row testimonials-heading"><h2 id="testimonials-title">Student testimonials</h2></div>
+          <div className="testimonial-grid" aria-labelledby="testimonials-title">
+            {site.testimonials.length ? site.testimonials.map((testimonial) => (
+              <figure className="testimonial-card" key={testimonial.quote}>
+                <blockquote>“{testimonial.quote}”</blockquote>
+                {testimonial.attribution && <figcaption>{testimonial.attribution}</figcaption>}
+              </figure>
+            )) : <div className="testimonial-card testimonial-pending">Coming soon.</div>}
+          </div>
+        </section>
+      )}
     </main>
   );
 }

@@ -16,6 +16,8 @@ export type SiteContent = {
   photoAlt: string;
   email: string;
   links: ProfileLink[];
+  teaching: TeachingItem[];
+  testimonials: Testimonial[];
 };
 
 export type ResearchLink = {
@@ -25,7 +27,18 @@ export type ResearchLink = {
   tooltip: string;
 };
 
+export type TeachingItem = {
+  title: string;
+  affiliation: string;
+  date: string;
+  summary: string;
+  links: ResearchLink[];
+};
+
+export type Testimonial = { quote: string; attribution: string };
+
 export type ResearchItem = {
+  current: boolean;
   title: string;
   date: string;
   sortDate: string;
@@ -111,6 +124,14 @@ export const site: SiteContent = {
   photoAlt: asString(rawSite.photoAlt, "Portrait of Peyton Jackson"),
   email: asString(rawSite.email),
   links: asLinkArray(rawSite.links),
+  teaching: (Array.isArray(rawSite.teaching) ? rawSite.teaching : []).map((item) => {
+    const record = asRecord(item);
+    return { title: asString(record.title), affiliation: asString(record.affiliation), date: asString(record.date), summary: asString(record.summary), links: asLinkArray(record.links) };
+  }).filter((item) => item.title),
+  testimonials: (Array.isArray(rawSite.testimonials) ? rawSite.testimonials : []).map((item) => {
+    const record = asRecord(item);
+    return { quote: asString(record.quote), attribution: asString(record.attribution) };
+  }).filter((item) => item.quote),
 };
 
 export const researchItems: ResearchItem[] = (
@@ -122,6 +143,7 @@ export const researchItems: ResearchItem[] = (
 
     return {
       published: record.published === true,
+      current: record.current === true,
       title: asString(record.title, "Untitled project"),
       date: asString(record.date, asString(record.year, "Undated")),
       sortDate: asString(record.sortDate, asString(record.year)),
@@ -138,6 +160,7 @@ export const researchItems: ResearchItem[] = (
   .filter((item) => item.published)
   .map(
     (item): ResearchItem => ({
+      current: item.current,
       title: item.title,
       date: item.date,
       sortDate: item.sortDate,

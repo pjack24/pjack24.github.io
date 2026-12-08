@@ -1,12 +1,110 @@
 [
   {
     "published": true,
+    "title": "Acting Aligned: Topological and Geometric Analysis of Alignment-Faking and Emotion-Acting Representations",
+    "date": "December 2026",
+    "sortDate": "2026-12-01",
+    "affiliation": "NeurIPS 2026 · NeurReps (PMLR, forthcoming)",
+    "kind": "Paper",
+    "summary": "With tools from persistent homology and geometric analysis, I analyzed representations associated with deception in LLMs, finding topological separation and shared signatures between alignment faking and acted emotion.",
+    "pdf": "",
+    "pdfLabel": "PDF",
+    "fileSize": "",
+    "links": [
+      {
+        "label": "PMLR",
+        "url": "",
+        "comingSoon": true,
+        "tooltip": "Coming soon"
+      },
+      {
+        "label": "Poster",
+        "url": "",
+        "comingSoon": true,
+        "tooltip": "Coming soon"
+      }
+    ],
+    "tags": []
+  },
+  {
+    "published": true,
+    "title": "Interpretable Latents Do Not Imply Causal Biosecurity Use",
+    "date": "December 2026",
+    "sortDate": "2026-12-01",
+    "affiliation": "NeurIPS 2026 · ICBINB-Bio",
+    "kind": "Paper",
+    "summary": "We use Sparse Auto-Encoders to find interpretable features including organism-specific latents in METAGENE-1, a genomic foundation model, but show that use of these features does not outperform other methods for biosecurity applications.",
+    "pdf": "",
+    "pdfLabel": "PDF",
+    "fileSize": "",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "",
+        "comingSoon": true,
+        "tooltip": "Coming soon"
+      },
+      {
+        "label": "Poster",
+        "url": "",
+        "comingSoon": true,
+        "tooltip": "Coming soon"
+      }
+    ],
+    "tags": []
+  },
+  {
+    "published": true,
+    "current": true,
+    "title": "CRIS Lab Research",
+    "date": "Fall 2026 – present",
+    "sortDate": "2026-09-01",
+    "affiliation": "Columbia University",
+    "kind": "Project",
+    "summary": "Investigating the theory of deep learning with mathematics and statistics.",
+    "pdf": "",
+    "pdfLabel": "PDF",
+    "fileSize": "",
+    "links": [
+      {
+        "label": "Report",
+        "url": "",
+        "comingSoon": true,
+        "tooltip": "Coming soon"
+      }
+    ],
+    "tags": []
+  },
+  {
+    "published": true,
+    "current": true,
+    "title": "Probabilistic Modeling of Transformer Circuits",
+    "date": "Fall 2026",
+    "sortDate": "2026-09-01",
+    "affiliation": "Columbia University · Probabilistic Models & Machine Learning",
+    "kind": "Project",
+    "summary": "Understanding transformer circuits through probabilistic modeling.",
+    "pdf": "",
+    "pdfLabel": "PDF",
+    "fileSize": "",
+    "links": [
+      {
+        "label": "Report",
+        "url": "",
+        "comingSoon": true,
+        "tooltip": "Coming soon"
+      }
+    ],
+    "tags": []
+  },
+  {
+    "published": true,
     "title": "Topological and Geometric Signals of Alignment Faking",
     "date": "August 2026",
     "sortDate": "2026-08-01",
     "affiliation": "BlueDot Impact",
     "kind": "Project",
-    "summary": "Looking for topological and geometric features and characterizations associated with alignment-faking. In progress.",
+    "summary": "Pilot study of topological and geometric features associated with alignment faking, preceding Acting Aligned.",
     "pdf": "/files/alignment-faking-pilot.pdf",
     "pdfLabel": "Pilot PDF",
     "fileSize": "246 KB",
@@ -21,17 +119,11 @@
     "affiliation": "NSF REU",
     "kind": "Project",
     "summary": "We developed topological discrepancy measures robust to anisotropic scaling noise. Applications to neural network latent representations and geospatial data.",
-    "pdf": "",
+    "pdf": "/files/opd-manuscript-draft.pdf",
     "fileSize": "",
-    "links": [
-      {
-        "label": "Preprint",
-        "url": "",
-        "comingSoon": true,
-        "tooltip": "Coming soon"
-      }
-    ],
-    "tags": []
+    "links": [],
+    "tags": [],
+    "pdfLabel": "Manuscript draft"
   },
   {
     "published": true,

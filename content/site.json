@@ -3,10 +3,47 @@
   "eyebrow": "",
   "headline": "Peyton Jackson",
   "bio": [
-    "Columbia Undergrad. AI Safety; interested in mathematical and statistical foundations of mechinterp. I also play violin."
+    "Hi! I am a Columbia undergrad interested in using tools from mathematics and statistics to interpret complex machine learning models. I also care a lot about AI safety and biosecurity. You can find some of my work on these topics on my website, and occasionally a miscellaneous blog post or two. I also have the stereotypical math interests of violin and rock climbing."
   ],
   "photo": "/profile-cropped.png",
   "photoAlt": "Peyton Jackson sitting outdoors beside a river at sunset",
   "email": "pj2465@columbia.edu",
-  "links": []
+  "links": [],
+  "teaching": [
+    {
+      "title": "Technical AI Safety Fellowship",
+      "affiliation": "Columbia AI Alignment Club",
+      "date": "Fall 2026",
+      "summary": "Facilitated a fellowship for around 20 students, from undergraduates to PhD students, covering reward hacking, goal misgeneralization, reinforcement learning, mechanistic interpretability, and contemporary AI safety research.",
+      "links": [
+        {
+          "label": "Syllabus",
+          "url": "",
+          "comingSoon": true,
+          "tooltip": "Coming soon"
+        },
+        {
+          "label": "Final quiz",
+          "url": "",
+          "comingSoon": true,
+          "tooltip": "Coming soon"
+        }
+      ]
+    },
+    {
+      "title": "Explorations in Number Theory",
+      "affiliation": "NCSSM",
+      "date": "Spring 2025",
+      "summary": "Co-designed and taught an introductory course in elementary number theory as part of NCSSM’s student-run course program.",
+      "links": [
+        {
+          "label": "Syllabus",
+          "url": "",
+          "comingSoon": true,
+          "tooltip": "Coming soon"
+        }
+      ]
+    }
+  ],
+  "testimonials": []
 }

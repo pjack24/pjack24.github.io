@@ -16,6 +16,8 @@ Edit `site.json`:
 - `photoAlt`: a short description of the portrait
 - `email`: your public email, or an empty string
 - `links`: optional profile links
+- `teaching`: course entries with `title`, `affiliation`, `date`, `summary` and resource `links` (same format as research links below)
+- `testimonials`: approved quotes with `quote` and `attribution`; keep empty until permission to publish is confirmed
 
 Example bio and links:
 
@@ -75,7 +77,7 @@ first. Use `pdfLabel` to customize the PDF link text. For an unavailable link,
 leave `url` empty and set `comingSoon` to
 `true`. Set `tooltip` to the message shown on hover or keyboard focus; leave it
 empty to use “Coming soon.” Set `published` to `false` while an entry is still
-a draft.
+a draft. Set `current` to `true` to show the entry in the separate Current Work section.
 
 ## Writing
 

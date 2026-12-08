@@ -61,9 +61,21 @@ test("shows profile content, projects, and published writing", async () => {
 
   assert.match(
     home,
-    /Columbia Undergrad\. AI Safety; interested in mathematical and statistical foundations of mechinterp\. I also play violin\./,
+    /Columbia undergrad interested in using tools from mathematics and statistics to interpret complex machine learning models/,
   );
   assert.match(home, /pj2465@columbia\.edu/);
+  assert.match(home, /Technical AI Safety Fellowship/);
+  assert.match(home, /Explorations in Number Theory/);
+  assert.match(home, /Student testimonials/);
+  assert.match(home, /Syllabus — Coming soon/);
+  assert.match(research, /Acting Aligned: Topological and Geometric Analysis/);
+  assert.match(research, /Interpretable Latents Do Not Imply Causal Biosecurity Use/);
+  assert.match(research, /Current Work/);
+  assert.match(research, /CRIS Lab Research/);
+  assert.match(research, /Probabilistic Modeling of Transformer Circuits/);
+  assert.match(research, /PMLR — Coming soon/);
+  assert.match(research, /opd-manuscript-draft\.pdf/);
+  assert.match(research, /Manuscript draft/);
   assert.match(home, /profile-cropped\.png/);
   assert.match(home, /Fort Tryon Park/);
   assert.match(home, /google\.com\/maps\/search/);
@@ -80,7 +92,7 @@ test("shows profile content, projects, and published writing", async () => {
   assert.match(research, /Pilot PDF/);
   assert.match(
     research,
-    /Looking for topological and geometric features and characterizations associated with alignment-faking\. In progress\./,
+    /Pilot study of topological and geometric features associated with alignment faking/,
   );
   assert.match(research, /Optimized Persistence Distance/);
   assert.match(research, /METAGENE-1 Interpretability/);
@@ -142,12 +154,11 @@ test("keeps owner-editable content files in place", async () => {
 
   assert.match(site, /"bio"/);
   const researchItems = JSON.parse(research);
-  assert.equal(researchItems.length, 5);
-  assert.equal(researchItems[0].sortDate, "2026-08-01");
-  assert.equal(researchItems[1].sortDate, "2026-07-01");
-  assert.equal(researchItems[2].sortDate, "2026-04-01");
-  assert.equal(researchItems[3].sortDate, "2025-05-01");
-  assert.equal(researchItems[4].sortDate, "2025-01-01");
+  assert.equal(researchItems.length, 9);
+  assert.equal(researchItems.filter((item) => item.current).length, 2);
+  assert.deepEqual(researchItems.filter((item) => !item.current).map((item) => item.sortDate), [
+    "2026-12-01", "2026-12-01", "2026-08-01", "2026-07-01", "2026-04-01", "2025-05-01", "2025-01-01",
+  ]);
   const generatedWritings = JSON.parse(writings);
   assert.equal(generatedWritings.length, 4);
   assert.equal(
