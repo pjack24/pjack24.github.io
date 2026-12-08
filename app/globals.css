@@ -1503,3 +1503,12 @@ p {
     border-top: 1px solid var(--line);
   }
 }
+
+/* Align teaching resources across equal-height cards. */
+.teaching-card {
+  display: flex;
+  flex-direction: column;
+}
+.teaching-card .item-links {
+  margin-top: auto;
+}
