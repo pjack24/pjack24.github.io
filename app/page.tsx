@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import type { Metadata } from "next";
 import { site, withBasePath } from "./content";
 import { ResourceLinks } from "./components/ResourceLinks";
@@ -46,6 +48,7 @@ function Portrait() {
 
 export default function Home() {
   const hasBio = site.bio.some((paragraph) => paragraph.trim().length > 0);
+  const quizAvailable = existsSync(join(process.cwd(), "public/files/CAIAC_Tech.pdf"));
 
   return (
     <main
@@ -97,7 +100,7 @@ export default function Home() {
                 <div className="item-meta"><span>{course.date}</span><span className="item-affiliation">{course.affiliation}</span></div>
                 <h3>{course.title}</h3>
                 <p>{course.summary}</p>
-                <div className="item-links"><ResourceLinks links={course.links} /></div>
+                <div className="item-links"><ResourceLinks links={course.links.map((link) => quizAvailable && course.title === "Technical AI Safety Fellowship" && link.label === "Final quiz" ? { ...link, url: "/files/CAIAC_Tech.pdf", comingSoon: false, tooltip: "" } : link)} /></div>
               </article>
             ))}
           </div>

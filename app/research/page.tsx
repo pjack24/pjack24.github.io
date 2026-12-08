@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import type { Metadata } from "next";
 import { EmptyState } from "../components/EmptyState";
 import { researchItems, withBasePath, type ResearchItem } from "../content";
@@ -43,6 +45,9 @@ function ResearchCard({ item }: { item: ResearchItem }) {
             </a>
           )}
           <ResourceLinks links={item.links} />
+          {item.title === "Interpretable Latents Do Not Imply Causal Biosecurity Use" && existsSync(join(process.cwd(), "public/files/187_Interpretable_latents_do_n.pdf")) && (
+            <a href={withBasePath("/files/187_Interpretable_latents_do_n.pdf")} target="_blank" rel="noreferrer">Local PDF<span className="sr-only"> (opens in a new tab)</span></a>
+          )}
         </div>
       </div>
     </article>
