@@ -11,6 +11,11 @@ export const metadata: Metadata = {
 };
 
 function ResearchCard({ item }: { item: ResearchItem }) {
+  const actingAlignedPoster = item.title.startsWith("Acting Aligned:")
+    ? ["acting-aligned-poster.pdf", "Acting_Aligned_Poster_v2(1).pdf"].find((filename) =>
+        existsSync(join(process.cwd(), "public/files", filename)),
+      )
+    : undefined;
   return (
     <article
       className="research-card"
@@ -44,7 +49,7 @@ function ResearchCard({ item }: { item: ResearchItem }) {
               <span className="sr-only"> (opens in a new tab)</span>
             </a>
           )}
-          <ResourceLinks links={item.links} />
+          <ResourceLinks links={item.links.map((link) => actingAlignedPoster && link.label === "Poster" ? { ...link, url: `/files/${encodeURIComponent(actingAlignedPoster)}`, comingSoon: false, tooltip: "" } : link)} />
           {item.title === "Interpretable Latents Do Not Imply Causal Biosecurity Use" && existsSync(join(process.cwd(), "public/files/187_Interpretable_latents_do_n.pdf")) && (
             <a href={withBasePath("/files/187_Interpretable_latents_do_n.pdf")} target="_blank" rel="noreferrer">Local PDF<span className="sr-only"> (opens in a new tab)</span></a>
           )}
