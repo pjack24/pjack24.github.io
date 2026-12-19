@@ -19,9 +19,9 @@
       },
       {
         "label": "Poster",
-        "url": "",
-        "comingSoon": true,
-        "tooltip": "Coming soon"
+        "url": "/files/Acting_Aligned_Poster_A1_Print.pdf",
+        "comingSoon": false,
+        "tooltip": ""
       }
     ],
     "tags": []
