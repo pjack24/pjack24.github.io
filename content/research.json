@@ -77,7 +77,7 @@
   },
   {
     "published": true,
-    "current": true,
+    "current": false,
     "title": "Probabilistic Modeling of Transformer Circuits",
     "date": "Fall 2026",
     "sortDate": "2026-09-01",
@@ -93,6 +93,12 @@
         "url": "",
         "comingSoon": true,
         "tooltip": "Coming soon"
+      },
+      {
+        "label": "Poster",
+        "url": "/files/probabilistic-circuits-poster.pdf",
+        "comingSoon": false,
+        "tooltip": ""
       }
     ],
     "tags": []
