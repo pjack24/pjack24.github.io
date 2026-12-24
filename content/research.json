@@ -90,9 +90,9 @@
     "links": [
       {
         "label": "Report",
-        "url": "",
-        "comingSoon": true,
-        "tooltip": "Coming soon"
+        "url": "/files/PMML_Final_report.pdf",
+        "comingSoon": false,
+        "tooltip": ""
       },
       {
         "label": "Poster",
