@@ -32,7 +32,7 @@
     "title": "Acting Aligned: Topological and Geometric Analysis of Alignment-Faking and Emotion-Acting Representations",
     "date": "October 2026",
     "sortDate": "2026-10-01",
-    "affiliation": "NeurIPS 2026 · NeurReps (PMLR, forthcoming)",
+    "affiliation": "NeurIPS 2026 · NeurReps (PMLR)",
     "kind": "Paper",
     "summary": "With tools from persistent homology and geometric analysis, I analyzed representations associated with deception in LLMs, finding topological separation and shared signatures between alignment faking and acted emotion.",
     "pdf": "",
@@ -41,9 +41,9 @@
     "links": [
       {
         "label": "PMLR",
-        "url": "",
-        "comingSoon": true,
-        "tooltip": "Coming soon"
+        "url": "https://proceedings.mlr.press/v359/jackson26a.html",
+        "comingSoon": false,
+        "tooltip": ""
       },
       {
         "label": "Poster",
