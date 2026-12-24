@@ -1,9 +1,37 @@
 [
   {
     "published": true,
-    "title": "Acting Aligned: Topological and Geometric Analysis of Alignment-Faking and Emotion-Acting Representations",
+    "current": false,
+    "title": "Probabilistic Modeling of Transformer Circuits",
     "date": "December 2026",
     "sortDate": "2026-12-01",
+    "affiliation": "STCS6701",
+    "kind": "Project",
+    "summary": "Understanding transformer circuits through probabilistic modeling.",
+    "pdf": "",
+    "pdfLabel": "PDF",
+    "fileSize": "",
+    "links": [
+      {
+        "label": "Report",
+        "url": "/files/PMML_Final_report.pdf",
+        "comingSoon": false,
+        "tooltip": ""
+      },
+      {
+        "label": "Poster",
+        "url": "/files/probabilistic-circuits-poster.pdf",
+        "comingSoon": false,
+        "tooltip": ""
+      }
+    ],
+    "tags": []
+  },
+  {
+    "published": true,
+    "title": "Acting Aligned: Topological and Geometric Analysis of Alignment-Faking and Emotion-Acting Representations",
+    "date": "October 2026",
+    "sortDate": "2026-10-01",
     "affiliation": "NeurIPS 2026 · NeurReps (PMLR, forthcoming)",
     "kind": "Paper",
     "summary": "With tools from persistent homology and geometric analysis, I analyzed representations associated with deception in LLMs, finding topological separation and shared signatures between alignment faking and acted emotion.",
@@ -29,8 +57,8 @@
   {
     "published": true,
     "title": "Interpretable Latents Do Not Imply Causal Biosecurity Use",
-    "date": "December 2026",
-    "sortDate": "2026-12-01",
+    "date": "October 2026",
+    "sortDate": "2026-10-01",
     "affiliation": "NeurIPS 2026 · ICBINB-Bio",
     "kind": "Paper",
     "summary": "We use Sparse Auto-Encoders to find interpretable features including organism-specific latents in METAGENE-1, a genomic foundation model, but show that use of these features does not outperform other methods for biosecurity applications.",
@@ -71,34 +99,6 @@
         "url": "",
         "comingSoon": true,
         "tooltip": "Coming soon"
-      }
-    ],
-    "tags": []
-  },
-  {
-    "published": true,
-    "current": false,
-    "title": "Probabilistic Modeling of Transformer Circuits",
-    "date": "Fall 2026",
-    "sortDate": "2026-09-01",
-    "affiliation": "STCS6701",
-    "kind": "Project",
-    "summary": "Understanding transformer circuits through probabilistic modeling.",
-    "pdf": "",
-    "pdfLabel": "PDF",
-    "fileSize": "",
-    "links": [
-      {
-        "label": "Report",
-        "url": "/files/PMML_Final_report.pdf",
-        "comingSoon": false,
-        "tooltip": ""
-      },
-      {
-        "label": "Poster",
-        "url": "/files/probabilistic-circuits-poster.pdf",
-        "comingSoon": false,
-        "tooltip": ""
       }
     ],
     "tags": []
